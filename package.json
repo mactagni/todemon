@@ -1,0 +1,18 @@
+{
+  "name": "todemon",
+  "version": "1.0.0",
+  "description": "Start a Node JS project with Typescript and Nodemon built-in",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "cli"
+  ],
+  "author": "Mac Tagni",
+  "license": "ISC",
+  "type": "module",
+  "bin": {
+    "todemon": "./index.js"
+  }
+}
